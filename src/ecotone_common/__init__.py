@@ -1,6 +1,6 @@
 """Ecotone Common - Shared utilities for Ecotone Flask applications."""
 
-__version__ = "0.1.0"
+__version__ = "0.2.0"
 
 from .consent import get_current_eula_version, log_consent
 from .email import LogBackend, SendGridBackend, SmtpBackend, create_email_backend
